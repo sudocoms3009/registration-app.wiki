@@ -9,4 +9,4 @@ identified as the data which is stored in the SQL database.
 
 ## Wits Registration App
 
-![Wits Registration App Architecture]
+![Wits Registration App Architecture](file:///C:/Users/User/Downloads/Untitled%20Diagram.png)
