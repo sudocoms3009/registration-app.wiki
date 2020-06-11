@@ -11,7 +11,7 @@ identified as the data which is stored in the SQL database.
 
 ![Wits Registration App Architecture](https://github.com/1395505/sudocoms3009-registration-app/blob/master/Untitled%20Diagram.png)
 
-###COMPONENT VIEW: Wits Registration App Component View.
+### COMPONENT VIEW: Wits Registration App Component View.
 The following diagram provides a representation of the component view of the
 Wits Registration App. It provides a depiction of the components which work
 together to realise the functionalities offered by the Wits Registration
