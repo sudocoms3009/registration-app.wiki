@@ -19,3 +19,10 @@ Application as well as the interfaces which offer interaction pathways between
 said components.
 
 ![Wits Registration App Component View](https://github.com/1395505/sudocoms3009-registration-app/blob/master/Component%20View%20diagram)
+
+
+### STATE DIAGRAM: Wits Registration App State Diagram View
+The following state diagram shows the state of the course from when a
+Student enrolled into the state of the class size. It specifically depict the Analysis of Algorithm (COMS2015A) states from the initial state to the final state. This Course was randomly chosen as the state of other diagrams will look similar. 
+
+![Wits Registration App State Diagram For A Course](https://github.com/1395505/sudocoms3009-registration-app/blob/master/state%20diagram.png)
