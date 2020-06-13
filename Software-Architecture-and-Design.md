@@ -42,3 +42,14 @@ the implementation of the Wits Registration App as well as the components
 which are present on each of these devices.
 
 ![Wits Registration App Deployment Diagram](https://github.com/1395505/sudocoms3009-registration-app/blob/master/deployment%20diagram.png)
+
+
+
+### LOGICAL VIEW: Wits Registration App Logical Diagram
+The following diagram provides a high-level overview of the flow on control
+between actors (in this case a User, the wits registration application itself and
+the SQL database) as well as the flow of data between these actors. This
+diagram follows the typical processes involved with the usage of the Wits
+Registration Application. Also the assumption is that if the further user action is no, the user closes the app, meaning He/She doesn't do anything, otherwise the user will continue to use the app until He/She gets the information He/she needs.
+
+![Wits Registration App Logical View Diagram](https://github.com/1395505/sudocoms3009-registration-app/blob/master/Logical%20View.png)
