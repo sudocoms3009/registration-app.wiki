@@ -34,3 +34,11 @@ been identified within the Wits Registration Application domain as well as the
 relationships between these entities.
 
 ![Wits Registration App Class Diagram](https://github.com/1395505/sudocoms3009-registration-app/blob/master/class%20diagram.png)
+
+
+### PHYSICAL VIEW: Wits Registration App Deployment Diagram
+The following diagram provides a depiction of the hardware devices active in
+the implementation of the Wits Registration App as well as the components
+which are present on each of these devices.
+
+![Wits Registration App Deployment Diagram](https://github.com/1395505/sudocoms3009-registration-app/blob/master/deployment%20diagram.png)
