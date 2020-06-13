@@ -26,3 +26,11 @@ The following state diagram shows the state of the course from when a
 Student enrolled into the state of the class size. It specifically depict the Analysis of Algorithm (COMS2015A) states from the initial state to the final state. This Course was randomly chosen as the state of other diagrams will look similar. 
 
 ![Wits Registration App State Diagram For A Course](https://github.com/1395505/sudocoms3009-registration-app/blob/master/state%20diagram.png)
+
+
+### CLASS DIAGRAM: Wits Registration App Class Diagram View
+The following diagram provides a depiction of the various entities which have
+been identified within the Wits Registration Application domain as well as the
+relationships between these entities.
+
+![Wits Registration App Class Diagram](https://github.com/1395505/sudocoms3009-registration-app/blob/master/class%20diagram.png)
