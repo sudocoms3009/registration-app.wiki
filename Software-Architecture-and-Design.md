@@ -53,3 +53,12 @@ diagram follows the typical processes involved with the usage of the Wits
 Registration Application. Also the assumption is that if the further user action is no, the user closes the app, meaning He/She doesn't do anything, otherwise the user will continue to use the app until He/She gets the information He/she needs.
 
 ![Wits Registration App Logical View Diagram](https://github.com/1395505/sudocoms3009-registration-app/blob/master/Logical%20View.png)
+
+
+### USE CASE DIAGRAM: Wits Registration App Use Case Diagram.
+The following diagram provides a representation of the functionality the Wits
+Registration App may offer users. It provides a brief overview of how an actor
+may interact with the system. Use Cases are further subdivided by Sprint in
+order to show which use cases were completed in which sprint cycle.
+
+![Wits registration use case diagram] (https://github.com/1395505/sudocoms3009-registration-app/blob/master/Use%20Case%20Diagram.png)
