@@ -61,4 +61,4 @@ Registration App may offer users. It provides a brief overview of how an actor
 may interact with the system. Use Cases are further subdivided by Sprint in
 order to show which use cases were completed in which sprint cycle.
 
-![Wits registration use case diagram] (https://github.com/1395505/sudocoms3009-registration-app/blob/master/Use%20Case%20Diagram.png)
+![Wits registration use case diagram](https://github.com/1395505/sudocoms3009-registration-app/blob/master/Use%20Case%20Diagram.png)
