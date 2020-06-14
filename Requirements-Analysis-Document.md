@@ -59,5 +59,46 @@ can see if I qualify for a course.\
       features e.g button).
    - Link the Admission to the Database.
 
-2. 
+2. As a user, i want to be able to see the date of the rules, so that i can know which ones apply to me.\
+**Completed Tasks**
+   - Create the Year of Rules Interface
+   - Customise the Interface
+
+
+## User Stories and Tasks Completed in Sprint 4.
+1. As a User, I want to be able to see the prerequisite courses of a certain module, so that i can know the pre-course requirements for that particular module.\
+**Completed Tasks**
+  - Create the Prerequisite Interface.
+  - Customise the Interface.
+  - Load the Prerequisite courses into the activity.
+  - Handle the back end of the User(i.e attach logic ui to the interface, e.g button)
+  - Link the data to the database.
+
+2.  As a User, I want to be able to see the co requisite courses of a certain module, so that i can know the co-course requirements for that particular module.\
+**Completed Tasks**
+   - create the co requisite course interface.
+   - customise the interface.
+   - Load the co requisite courses into the activity.
+   - Handle the back end of the user, i.e Attach logic UI to the interface, e.g button.
+   - Link the activity to the database.
+
+3. As a User, I want to be able to read the course description, so that i can know the expectations about it.\
+**Completed Tasks**
+   - Add a course Description.
+   - Link the course description with its course in the database.
+
+4. As a User, I want to be able to see the amount of credit points a course has, so that i can know how much it weighs.\
+**Completed Tasks**
+   - Add credit points of course to a course text view.
+   - Add credit points to the database.
+
+
+5. As a User, I want to be able to navigate to courses according to their year of study, so that i can easily find courses i want information about.\
+**Completed Tasks**
+   - Create the Course Division Interface.
+   - Customise the interface.
+   - Add courses to respective activities.
+   - Handle back end of the User,Attach logic UI to the interface.
+   - Link the courses with the database.
+
 
