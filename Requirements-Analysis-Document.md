@@ -101,4 +101,9 @@ can see if I qualify for a course.\
    - Handle back end of the User,Attach logic UI to the interface.
    - Link the courses with the database.
 
+6. As a User, I want to be able to see how long a particular course takes, so that i can know if it is a full year course or a semester course.\
+**Completed Tasks**
+   - Add a course duration to a text view of a course.
+   - Add the course duration to the database.
+
 
