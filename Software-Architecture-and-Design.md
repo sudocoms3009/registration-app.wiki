@@ -19,7 +19,7 @@ Application as well as the interfaces which offer interaction pathways between
 said components.
 
 ![Wits Registration App Component View](https://github.com/1395505/sudocoms3009-registration-app/blob/master/Component%20View%20diagram)
-
+![Wits registration App Component View](https://github.com/1395505/sudocoms3009-registration-app/blob/master/Component%20View.png)
 
 ### STATE DIAGRAM: Wits Registration App State Diagram View
 The following state diagram shows the state of the course from when a
